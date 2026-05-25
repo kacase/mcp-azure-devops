@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "azure-devops": {
+      "command": "npx",
+      "args": [
+        "mcp_azure_devops"
+      ],
+      "env": {
+        "AZURE_DEVOPS_ORGANIZATION": "lhg-ddl",
+        "AZURE_DEVOPS_PROJECT": "SWISSCAT",
+        "AZURE_DEVOPS_PAT": "your-personal-access-token-here",
+        "AZURE_DEVOPS_DEFAULT_BOARD": "Squad Alpha Board"
+      }
+    }
+  }
+}
